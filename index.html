@@ -3,12 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="개인 포트폴리오 | 프로젝트, 경력, 기술 스택 소개" />
-  <title>Hyunhak Kim | Portfolio</title>
+  <meta name="description" content="경상대 대학생을 위한 학습·커리어 동반 서비스, 캠퍼스데이" />
+  <title>캠퍼스데이 | 경상대 대학생을 위한 서비스</title>
 
-  <!-- Open Graph (공유용) -->
-  <meta property="og:title" content="Hyunhak Kim | Portfolio" />
-  <meta property="og:description" content="프로젝트 · 경력 · 기술 스택을 한눈에" />
+  <meta property="og:title" content="캠퍼스데이 | 경상대 대학생을 위한 서비스" />
+  <meta property="og:description" content="하루 10분으로 스터디, 커리어, 캠퍼스 혜택까지 한 곳에서" />
   <meta property="og:type" content="website" />
 
   <style>
@@ -25,7 +24,6 @@
       --max: 1120px;
       --focus: 0 0 0 3px rgba(124,92,255,.35);
     }
-    /* Light theme */
     [data-theme="light"]{
       --bg:#f6f7fb;
       --panel:#ffffff;
@@ -45,7 +43,7 @@
                   radial-gradient(1000px 700px at 90% 15%, rgba(34,211,238,.18), transparent 60%),
                   var(--bg);
       color:var(--text);
-      line-height:1.55;
+      line-height:1.6;
     }
     a{color:inherit; text-decoration:none}
     .container{max-width:var(--max); margin:0 auto; padding:0 20px}
@@ -56,7 +54,6 @@
     }
     .skip:focus{left:20px; outline:none; box-shadow:var(--focus)}
 
-    /* Header */
     header{
       position:sticky; top:0; z-index:50;
       backdrop-filter: blur(12px);
@@ -119,7 +116,6 @@
       width:max-content;
     }
 
-    /* Mobile menu */
     .menu-btn{display:none}
     .mobile-panel{
       display:none;
@@ -131,7 +127,6 @@
     [data-theme="light"] .mobile-panel a:hover{background:rgba(10,18,32,.05)}
     .mobile-actions{display:flex; gap:10px; margin-top:8px; flex-wrap:wrap}
 
-    /* Sections */
     main{padding:40px 0 60px}
     section{padding:42px 0}
     .grid{
@@ -215,7 +210,6 @@
       gap:14px;
     }
 
-    /* Timeline */
     .timeline{display:flex; flex-direction:column; gap:12px}
     .t-item{
       display:flex; gap:12px;
@@ -233,7 +227,6 @@
     .t-item b{display:block}
     .t-item small{color:var(--muted)}
 
-    /* Contact */
     form{display:grid; gap:10px}
     label{font-size:13px; color:var(--muted)}
     input, textarea{
@@ -253,11 +246,9 @@
       border-top:1px solid var(--line);
     }
 
-    /* Reveal animation */
     .reveal{opacity:0; transform: translateY(10px); transition: .6s ease}
     .reveal.on{opacity:1; transform: translateY(0)}
 
-    /* Responsive */
     @media (max-width: 920px){
       .grid{grid-template-columns:1fr; }
       .cards{grid-template-columns:1fr; }
@@ -278,23 +269,22 @@
       <div class="nav">
         <a class="brand" href="#top" aria-label="홈으로">
           <div class="logo" aria-hidden="true"></div>
-          <span>Hyunhak<span class="grad">.Portfolio</span></span>
+          <span>캠퍼스<span class="grad">데이</span></span>
         </a>
 
         <nav class="nav-links" aria-label="주요 메뉴">
-          <a href="#about">소개</a>
-          <a href="#projects">프로젝트</a>
-          <a href="#skills">스킬</a>
-          <a href="#experience">경력</a>
-          <a href="#contact">연락</a>
+          <a href="#why">왜 캠퍼스데이</a>
+          <a href="#features">핵심 기능</a>
+          <a href="#program">런칭 프로그램</a>
+          <a href="#community">후기</a>
+          <a href="#contact">문의</a>
         </nav>
 
         <div style="display:flex; gap:10px; align-items:center;">
           <button class="btn icon" id="themeBtn" aria-label="테마 전환" title="테마 전환">
-            <!-- moon/sun icon (inline) -->
             <span aria-hidden="true">🌓</span>
           </button>
-          <a class="btn primary" href="#contact">함께 일해요</a>
+          <a class="btn primary" href="#contact">사전 신청하기</a>
           <button class="btn icon menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobilePanel" aria-label="모바일 메뉴">
             ☰
           </button>
@@ -302,14 +292,14 @@
       </div>
 
       <div class="mobile-panel" id="mobilePanel" hidden>
-        <a href="#about">소개</a>
-        <a href="#projects">프로젝트</a>
-        <a href="#skills">스킬</a>
-        <a href="#experience">경력</a>
-        <a href="#contact">연락</a>
+        <a href="#why">왜 캠퍼스데이</a>
+        <a href="#features">핵심 기능</a>
+        <a href="#program">런칭 프로그램</a>
+        <a href="#community">후기</a>
+        <a href="#contact">문의</a>
         <div class="mobile-actions">
-          <a class="btn" href="#projects">프로젝트 보기</a>
-          <a class="btn primary" href="#contact">연락하기</a>
+          <a class="btn" href="#features">기능 살펴보기</a>
+          <a class="btn primary" href="#contact">사전 신청하기</a>
         </div>
       </div>
     </div>
@@ -317,29 +307,28 @@
 
   <main id="content">
     <div class="container">
-      <!-- HERO -->
       <section class="grid hero" id="top">
         <div class="card reveal">
-          <span class="pill">👋 안녕하세요, <b style="color:var(--text)">Hyunhak Kim</b> 입니다</span>
+          <span class="pill">🎓 경상대 대학생 전용 런칭</span>
           <h1>
-            문제를 <span class="grad">명확히 정의</span>하고<br/>
-            빠르게 <span class="grad">해결</span>하는 엔지니어
+            캠퍼스 생활을 <span class="grad">하루 10분</span>으로<br/>
+            더 똑똑하게 만드는 서비스
           </h1>
           <p>
-            항공/AI/소프트웨어 중심으로 프로젝트를 수행합니다. 데이터 기반으로 설계하고,
-            문서화·재현 가능한 결과물을 만드는 걸 중요하게 생각합니다.
+            스터디 매칭, 커리어 플래너, 학교 주변 혜택까지 한 번에.
+            경상대 학생들에게 필요한 정보를 모아 맞춤형으로 제공합니다.
           </p>
 
           <div class="hero-actions">
-            <a class="btn primary" href="#projects">대표 프로젝트 보기</a>
-            <a class="btn" href="#contact">연락하기</a>
-            <a class="btn" href="./resume.pdf" download>이력서 PDF (옵션)</a>
+            <a class="btn primary" href="#contact">사전 신청하기</a>
+            <a class="btn" href="#features">기능 자세히 보기</a>
+            <a class="btn" href="#program">런칭 혜택 확인</a>
           </div>
 
           <div class="meta">
-            <span class="pill">📍 Korea / Remote</span>
-            <span class="pill">🛠️ ML · CV · Embedded</span>
-            <span class="pill">✉️ your.email@example.com</span>
+            <span class="pill">📍 GNU 캠퍼스 인증</span>
+            <span class="pill">🧭 개인화 추천</span>
+            <span class="pill">🎁 첫 달 무료</span>
           </div>
         </div>
 
@@ -347,147 +336,110 @@
           <div class="mini reveal">
             <div class="avatar" aria-hidden="true"></div>
             <div>
-              <strong>요약</strong>
-              <span>AI 모델링 · 시스템 통합 · 문서화 중심</span>
+              <strong>캠퍼스 맞춤</strong>
+              <span>학과/학년/관심사로 자동 큐레이션</span>
             </div>
           </div>
           <div class="mini reveal">
-            <div aria-hidden="true">🏆</div>
+            <div aria-hidden="true">⚡</div>
             <div>
-              <strong>하이라이트</strong>
-              <span>성능 개선, 자동화, 품질/테스트 체계화</span>
+              <strong>10분 루틴</strong>
+              <span>오늘의 스터디, 공모전, 과제 정리까지</span>
             </div>
           </div>
           <div class="mini reveal">
-            <div aria-hidden="true">🔗</div>
+            <div aria-hidden="true">🤝</div>
             <div>
-              <strong>링크</strong>
-              <span>
-                <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a> ·
-                <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a> ·
-                <a href="#" target="_blank" rel="noreferrer">Blog</a>
-              </span>
+              <strong>커뮤니티</strong>
+              <span>실제 경상대 재학생 후기 기반</span>
             </div>
           </div>
         </aside>
       </section>
 
-      <!-- ABOUT -->
-      <section id="about" class="reveal">
+      <section id="why" class="reveal">
         <div class="card">
-          <h2>소개</h2>
+          <h2>왜 캠퍼스데이인가요?</h2>
           <p class="muted">
-            간단한 자기소개를 3~5줄로 작성하세요. 예: “비전 기반 시스템/모델을 만들고, 실제 환경에서 안정적으로 동작하도록
-            최적화와 검증까지 진행합니다.”
+            경상대 학생들이 겪는 정보 분산과 커리어 준비의 공백을 해결하기 위해 만들어졌습니다.
+            강의/스터디/혜택 정보를 한 곳에 모아 오늘 바로 실행할 수 있게 돕습니다.
           </p>
           <div class="divider"></div>
 
           <div class="two">
             <div class="card" style="box-shadow:none">
-              <h3 style="margin:0 0 8px">관심 분야</h3>
+              <h3 style="margin:0 0 8px">학생 맞춤 추천</h3>
               <p class="muted" style="margin:0">
-                Computer Vision, Deep Learning, Edge Deployment, Simulation, Testing/Automation
+                학과, 관심 분야, 일정에 따라 스터디와 프로그램을 자동 추천합니다.
               </p>
             </div>
             <div class="card" style="box-shadow:none">
-              <h3 style="margin:0 0 8px">가치관</h3>
+              <h3 style="margin:0 0 8px">지금 바로 실행</h3>
               <p class="muted" style="margin:0">
-                재현 가능성 · 문서화 · 커뮤니케이션 · 작은 개선의 누적
+                오늘 할 일, 체크리스트, 신청 마감까지 하루 10분으로 정리합니다.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- PROJECTS -->
-      <section id="projects" class="reveal">
+      <section id="features" class="reveal">
         <div class="card">
-          <h2>대표 프로젝트</h2>
+          <h2>핵심 기능</h2>
           <p class="muted" style="margin-top:0">
-            3~6개 정도가 가장 보기 좋습니다. 각 카드에 “문제 → 접근 → 결과(수치)” 형태로 적으면 강합니다.
+            런칭 초기에는 경상대 캠퍼스에 최적화된 핵심 기능부터 제공합니다.
           </p>
 
           <div class="cards" style="margin-top:14px">
             <article class="card proj" style="box-shadow:none">
-              <h3>프로젝트 A · 실시간 비전 파이프라인</h3>
-              <p>지연시간 <b>35%</b> 감소, 추론 안정성 향상. (ONNX/TensorRT 최적화)</p>
+              <h3>스터디 & 팀플 매칭</h3>
+              <p>관심 분야, 시간대, 목표를 기준으로 가장 적합한 팀을 추천합니다.</p>
               <div class="tags">
-                <span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">ONNX</span><span class="tag">TensorRT</span>
+                <span class="tag">맞춤 매칭</span><span class="tag">일정 관리</span><span class="tag">캘린더 연동</span>
               </div>
-              <div class="divider"></div>
-              <a class="btn" href="#" target="_blank" rel="noreferrer">데모/리포지토리</a>
             </article>
 
             <article class="card proj" style="box-shadow:none">
-              <h3>프로젝트 B · 데이터 라벨링/검증 자동화</h3>
-              <p>검증 시간 <b>50%</b> 절감, 오류 재현율 개선. (리포트 자동 생성)</p>
+              <h3>커리어 로드맵</h3>
+              <p>졸업까지 남은 기간을 기준으로 목표와 이력서 체크리스트를 제공합니다.</p>
               <div class="tags">
-                <span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">CI</span><span class="tag">QA</span>
+                <span class="tag">진로 설계</span><span class="tag">포트폴리오</span><span class="tag">체크리스트</span>
               </div>
-              <div class="divider"></div>
-              <a class="btn" href="#" target="_blank" rel="noreferrer">케이스 스터디</a>
             </article>
 
             <article class="card proj" style="box-shadow:none">
-              <h3>프로젝트 C · 시스템 통합/테스트</h3>
-              <p>통합 테스트 커버리지 확대, 릴리즈 안정화. (테스트 매트릭스/문서화)</p>
+              <h3>캠퍼스 혜택 알림</h3>
+              <p>학내 공지, 교내 혜택, 제휴 쿠폰을 요약해서 알려드립니다.</p>
               <div class="tags">
-                <span class="tag">C/C++</span><span class="tag">MATLAB</span><span class="tag">HIL</span><span class="tag">Docs</span>
+                <span class="tag">공지 요약</span><span class="tag">혜택 큐레이션</span><span class="tag">마감 알림</span>
               </div>
-              <div class="divider"></div>
-              <a class="btn" href="#" target="_blank" rel="noreferrer">요약 보기</a>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- SKILLS -->
-      <section id="skills" class="reveal">
+      <section id="program" class="reveal">
         <div class="card">
-          <h2>스킬</h2>
-          <div class="two" style="margin-top:12px">
-            <div class="card" style="box-shadow:none">
-              <h3 style="margin:0 0 10px">Tech</h3>
-              <div class="tags">
-                <span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">OpenCV</span>
-                <span class="tag">C/C++</span><span class="tag">MATLAB</span><span class="tag">Linux</span>
-                <span class="tag">Docker</span><span class="tag">Git</span><span class="tag">CI/CD</span>
-              </div>
-            </div>
-            <div class="card" style="box-shadow:none">
-              <h3 style="margin:0 0 10px">Strength</h3>
-              <div class="tags">
-                <span class="tag">문제정의</span><span class="tag">실험 설계</span><span class="tag">성능 최적화</span>
-                <span class="tag">테스트/검증</span><span class="tag">문서화</span><span class="tag">협업</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- EXPERIENCE -->
-      <section id="experience" class="reveal">
-        <div class="card">
-          <h2>경력 / 활동</h2>
+          <h2>런칭 프로그램</h2>
           <div class="timeline" style="margin-top:12px">
             <div class="t-item">
               <div class="dot" aria-hidden="true"></div>
               <div>
-                <b>Company / Lab · Role</b>
-                <small>2023.01 – Present · 핵심 성과 1~2줄</small>
+                <b>1차 베타 모집 · 200명 한정</b>
+                <small>2024.11 – 2024.12</small>
                 <div class="muted" style="margin-top:6px">
-                  - 성과를 “숫자”로 표현 (예: 지연시간 20% 감소, 정확도 +3.2%p)<br/>
-                  - 어떤 방식으로 했는지 핵심 키워드만
+                  - 경상대 인증 학생 대상, 우선 기능 요청 반영<br/>
+                  - 참여자 전원 프리미엄 1개월 제공
                 </div>
               </div>
             </div>
             <div class="t-item">
               <div class="dot" aria-hidden="true"></div>
               <div>
-                <b>Project / Study · Topic</b>
-                <small>2021.03 – 2022.12 · 논문/발표/대회 등</small>
+                <b>캠퍼스데이 정식 오픈</b>
+                <small>2025.01 예정</small>
                 <div class="muted" style="margin-top:6px">
-                  - 링크나 결과물(슬라이드/리포지토리)이 있으면 추가
+                  - 학과별 커뮤니티 + 멘토링 기능 추가
                 </div>
               </div>
             </div>
@@ -495,47 +447,72 @@
         </div>
       </section>
 
-      <!-- CONTACT -->
+      <section id="community" class="reveal">
+        <div class="card">
+          <h2>경상대 학생들의 기대 후기</h2>
+          <div class="two" style="margin-top:12px">
+            <div class="card" style="box-shadow:none">
+              <p class="muted" style="margin:0">
+                “공모전과 스터디 정보를 한 곳에서 보고 싶었어요.
+                캠퍼스데이에서 일정까지 자동으로 정리된다니 기대됩니다.”
+              </p>
+              <div class="divider"></div>
+              <strong>컴퓨터공학과 3학년 김○○</strong>
+            </div>
+            <div class="card" style="box-shadow:none">
+              <p class="muted" style="margin:0">
+                “취업 준비가 막막했는데, 커리어 로드맵으로 할 일을 정리할 수 있을 것 같아요.”
+              </p>
+              <div class="divider"></div>
+              <strong>경영학과 4학년 박○○</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="contact" class="reveal">
         <div class="card">
-          <h2>연락</h2>
+          <h2>사전 신청 & 문의</h2>
           <p class="muted" style="margin-top:0">
-            아래 폼은 기본적으로 “메일 앱 열기” 방식입니다. (서버 없이 동작)
-            실제 전송형으로 만들려면 Formspree 같은 서비스를 연결하면 됩니다.
+            경상대 학생이면 누구나 신청 가능합니다. 빠르게 연락드릴게요.
           </p>
 
           <div class="two" style="margin-top:12px">
             <div class="card" style="box-shadow:none">
-              <h3 style="margin:0 0 10px">빠른 연락</h3>
+              <h3 style="margin:0 0 10px">빠른 안내</h3>
               <div class="muted">
-                ✉️ <a href="mailto:your.email@example.com">your.email@example.com</a><br/>
-                🔗 <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a><br/>
-                💼 <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+                ✉️ <a href="mailto:hello@campusday.kr">hello@campusday.kr</a><br/>
+                💬 카카오톡 채널: @campusday<br/>
+                📍 경상대 진주캠퍼스
               </div>
               <div class="divider"></div>
-              <a class="btn primary" href="mailto:your.email@example.com?subject=Portfolio%20Contact&body=안녕하세요,%0D%0A">
-                메일 보내기
+              <a class="btn primary" href="mailto:hello@campusday.kr?subject=캠퍼스데이%20사전%20신청">
+                메일로 신청하기
               </a>
             </div>
 
             <div class="card" style="box-shadow:none">
-              <h3 style="margin:0 0 10px">메시지 남기기</h3>
+              <h3 style="margin:0 0 10px">신청서 남기기</h3>
               <form id="contactForm">
                 <div>
                   <label for="name">이름</label>
                   <input id="name" name="name" placeholder="홍길동" autocomplete="name" />
                 </div>
                 <div>
-                  <label for="email">이메일</label>
+                  <label for="major">학과</label>
+                  <input id="major" name="major" placeholder="예: 컴퓨터공학과" />
+                </div>
+                <div>
+                  <label for="email">연락처(이메일)</label>
                   <input id="email" name="email" placeholder="you@example.com" autocomplete="email" />
                 </div>
                 <div>
-                  <label for="message">내용</label>
-                  <textarea id="message" name="message" placeholder="간단히 적어주세요."></textarea>
+                  <label for="message">관심 분야</label>
+                  <textarea id="message" name="message" placeholder="스터디, 공모전, 인턴, 멘토링 등"></textarea>
                 </div>
-                <button class="btn primary" type="submit">메일 앱으로 보내기</button>
+                <button class="btn primary" type="submit">사전 신청 보내기</button>
                 <div class="muted" style="font-size:12px">
-                  * “보내기”는 실제 서버 전송이 아니라, 입력값을 기반으로 mailto 링크를 생성합니다.
+                  * 입력값을 기반으로 메일 앱이 열립니다.
                 </div>
               </form>
             </div>
@@ -546,8 +523,8 @@
       <footer class="foot">
         <div class="container" style="padding:0">
           <div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap">
-            <span>© <span id="year"></span> Hyunhak Kim. All rights reserved.</span>
-            <span class="muted">Built with HTML/CSS/JS</span>
+            <span>© <span id="year"></span> 캠퍼스데이. All rights reserved.</span>
+            <span class="muted">경상대 학생과 함께 만드는 서비스</span>
           </div>
         </div>
       </footer>
@@ -555,7 +532,6 @@
   </main>
 
   <script>
-    // ====== Theme ======
     const root = document.body;
     const themeBtn = document.getElementById("themeBtn");
     const savedTheme = localStorage.getItem("theme");
@@ -566,7 +542,6 @@
       localStorage.setItem("theme", root.dataset.theme);
     });
 
-    // ====== Mobile menu ======
     const menuBtn = document.getElementById("menuBtn");
     const mobilePanel = document.getElementById("mobilePanel");
     menuBtn?.addEventListener("click", () => {
@@ -576,7 +551,6 @@
       menuBtn.setAttribute("aria-expanded", String(!isOpen));
     });
 
-    // Close mobile panel when clicking a link
     mobilePanel?.querySelectorAll("a").forEach(a => {
       a.addEventListener("click", () => {
         mobilePanel.setAttribute("hidden", "");
@@ -584,7 +558,6 @@
       });
     });
 
-    // ====== Reveal on scroll ======
     const els = document.querySelectorAll(".reveal");
     const io = new IntersectionObserver((entries) => {
       entries.forEach(e => {
@@ -593,24 +566,22 @@
     }, { threshold: 0.12 });
     els.forEach(el => io.observe(el));
 
-    // ====== Footer year ======
     document.getElementById("year").textContent = new Date().getFullYear();
 
-    // ====== Contact mailto generation ======
     const form = document.getElementById("contactForm");
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       const name = document.getElementById("name").value.trim();
+      const major = document.getElementById("major").value.trim();
       const email = document.getElementById("email").value.trim();
       const msg = document.getElementById("message").value.trim();
 
-      const subject = encodeURIComponent(`[Portfolio] ${name || "문의"} (${email || "연락처 없음"})`);
+      const subject = encodeURIComponent(`[캠퍼스데이] 사전 신청 (${name || "이름 미입력"})`);
       const body = encodeURIComponent(
-        `안녕하세요.\n\n이름: ${name || "-"}\n이메일: ${email || "-"}\n\n내용:\n${msg || "-"}\n`
+        `안녕하세요.\n\n이름: ${name || "-"}\n학과: ${major || "-"}\n이메일: ${email || "-"}\n\n관심 분야:\n${msg || "-"}\n`
       );
 
-      // TODO: 아래 이메일 주소를 본인 것으로 바꾸세요
-      window.location.href = `mailto:your.email@example.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:hello@campusday.kr?subject=${subject}&body=${body}`;
     });
   </script>
 </body>
